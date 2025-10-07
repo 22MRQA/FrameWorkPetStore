@@ -1,0 +1,1 @@
+{"uuid":"e724b7f9-d644-4984-a3c7-c1681956757a","name":"user.PetStoreUserTest","children":["dba8aa9b-6be0-45c6-815f-396840404c1c"],"befores":[{"name":"createUser","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1759830087576,"stop":1759830087581}],"afters":[],"start":1759830087541,"stop":1759830089008}
